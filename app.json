@@ -1,10 +1,10 @@
 {
   "version": "0.3",
   "kind": "app",
-  "generatedAt": "2026-11-30T09:55:35.328Z",
+  "generatedAt": "2026-11-30T11:22:20.176Z",
   "item": {
     "title": "Ūkio subjektai pasirinktoje teritorijoje",
-    "subtitle": "2026 m. veikiantys ūkio subjektai · EVRK poklasiai"
+    "subtitle": "2026 m. veikiantys ūkio subjektai · Ekonominės veiklos pagal EVRK"
   },
   "map": {
     "type": "webmap",
@@ -104,16 +104,20 @@
       "left": {
         "hidden": false,
         "width": "400px",
-        "title": "Teritorijos analizė",
+        "title": "Pasirinkta teritorija",
         "collapsed": false,
         "blocks": [
           {
             "type": "customMount",
-            "id": "polygon-controls"
+            "id": "territory-controls"
           },
           {
             "type": "customMount",
-            "id": "polygon-results"
+            "id": "territory-metrics"
+          },
+          {
+            "type": "customMount",
+            "id": "territory-ranking"
           }
         ]
       }
@@ -124,44 +128,51 @@
         "id": "default-home",
         "type": "home",
         "slot": "top-left",
+        "title": "Pradinė aprėptis",
         "config": {}
       },
       {
         "id": "default-scale-bar",
         "type": "scaleBar",
         "slot": "bottom-left",
+        "title": "Mastelis",
         "config": {}
       },
       {
         "id": "default-legend",
         "type": "legend",
         "slot": "bottom-left",
+        "title": "Legenda",
         "config": {}
       },
       {
         "id": "default-layer-list",
         "type": "layerList",
         "slot": "top-right",
+        "title": "Sluoksniai",
         "config": {}
       },
       {
         "id": "default-basemap-gallery",
         "type": "basemapGallery",
         "slot": "top-right",
+        "title": "Pagrindo žemėlapiai",
         "config": {}
       }
     ],
     "interactions": [],
     "behaviors": [
       {
-        "id": "polygon-business-analysis",
-        "label": "Ūkio subjektų analizė pagal nubraižytą poligoną",
-        "bundlePath": "./runtime/behaviors/polygon-business-analysis-d089a11e4fc4010d.js",
-        "sourceSha256": "d089a11e4fc4010dd2360a5359614482763d1dabcde699b76feffe68ffd58d91",
+        "id": "territory-analysis",
+        "label": "Teritorijos braižymas ir ūkio subjektų statistika",
+        "bundlePath": "./runtime/behaviors/territory-analysis-685fcd3f63b1c3df.js",
+        "sourceSha256": "685fcd3f63b1c3df6d8d902dd2e234b6162dda5c6b2d653ea97afd9ad01f994b",
         "modulePaths": [
           "esri/Graphic",
           "esri/geometry/Polygon",
           "esri/geometry/operators/geodeticAreaOperator",
+          "esri/geometry/operators/simplifyOperator",
+          "esri/intl",
           "esri/layers/GraphicsLayer",
           "esri/widgets/Sketch/SketchViewModel"
         ],
@@ -171,25 +182,26 @@
           "titleField": "evrk_subclass_title"
         },
         "mounts": [
-          "polygon-controls",
-          "polygon-results"
+          "territory-controls",
+          "territory-metrics",
+          "territory-ranking"
         ],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-11-30T10:59:06.686Z"
+        "installedAt": "2026-11-30T11:31:25.112Z"
       }
     ]
   },
   "nova": {
-    "basename": "dc22da64-a841-43ba-960e-047659a3b5bd",
+    "basename": "96ab6c1e-4f8c-4614-b92e-cf5d1b23c9f2",
     "presentationMode": "app",
     "ownedGraphicsLayerIds": [],
     "origin": {
       "portalUrl": "https://hb.maps.arcgis.com",
-      "mapId": "output-d357d1bb-aac4-4c18-bcf9-c93e34c786d1",
+      "mapId": "output-7664cbdd-c482-4235-b93a-2acebaa28cd9",
       "mapName": "New Conversation",
       "viewMode": "2d",
-      "capturedAt": "2026-11-30T10:52:14.827Z",
+      "capturedAt": "2026-11-30T11:23:57.073Z",
       "sourceItem": {
         "itemId": "7a957a7b96b74a65898c76dc4f9a4651",
         "portalUrl": "https://hb.maps.arcgis.com"

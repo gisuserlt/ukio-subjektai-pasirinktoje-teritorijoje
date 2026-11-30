@@ -8,7 +8,7 @@
       "layerType": "ArcGISFeatureLayer",
       "layerDefinition": {
         "minScale": 0,
-        "definitionExpression": "adresas LIKE '%Alyt%'",
+        "definitionExpression": null,
         "fieldConfigurations": [
           {
             "name": "pajamos",
@@ -428,10 +428,10 @@
           "latestWkid": 3346,
           "wkid": 2600
         },
-        "xmin": 304066.0243740912,
-        "ymin": 5937454.384908624,
-        "xmax": 679775.109125594,
-        "ymax": 6275592.561184976
+        "xmin": 495799.4805849532,
+        "ymin": 6025257.172853446,
+        "xmax": 509266.79918625706,
+        "ymax": 6033710.627260355
       }
     }
   }
