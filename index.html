@@ -1,120 +1,80 @@
 <!doctype html>
-<html lang="en" data-theme="light" data-accent="default" data-design>
+<html lang="en" data-theme="dark" data-accent="default" data-design>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>ArcGIS Nova app</title>
     <script src="./locale.js"></script>
-    <link rel="stylesheet" href="https://js.arcgis.com/5.1.3/esri/themes/light/main.css" />
+    <link rel="stylesheet" href="https://js.arcgis.com/5.1.3/esri/themes/dark/main.css" />
     <link rel="stylesheet" href="./app.css" />
     <style id="app-design">
 :root[data-design] .calcite-mode-light {
-  --calcite-color-background: #c4cbd2;
-  --calcite-color-foreground-1: #e5eaef;
-  --calcite-color-foreground-2: #d3d9df;
-  --calcite-color-text-1: #060e15;
-  --calcite-color-text-2: #3b434b;
-  --calcite-color-border-1: #7f8890;
-  --calcite-color-brand: #970d63;
-  --calcite-color-brand-hover: #850b57;
-  --calcite-color-brand-press: #730a4b;
-  --calcite-color-text-inverse: #f2f6f9;
+  --calcite-color-background: #f7f7f7;
+  --calcite-color-foreground-1: #ffffff;
+  --calcite-color-foreground-2: #f2f2f2;
+  --calcite-color-text-1: #141414;
+  --calcite-color-text-2: #4a4a4a;
+  --calcite-color-border-1: #d4d4d4;
+  --calcite-color-brand: #0073e6;
+  --calcite-color-brand-hover: #0062c4;
+  --calcite-color-brand-press: #0051a1;
   --calcite-color-foreground-3: color-mix(in srgb, var(--calcite-color-foreground-2) 95%, var(--calcite-color-text-1));
   --calcite-color-text-3: color-mix(in srgb, var(--calcite-color-text-2) 85%, var(--calcite-color-foreground-1));
   --calcite-color-border-2: color-mix(in srgb, var(--calcite-color-border-1) 75%, var(--calcite-color-foreground-1));
   --calcite-color-border-3: color-mix(in srgb, var(--calcite-color-border-1) 50%, var(--calcite-color-foreground-1));
   --calcite-color-border-input: color-mix(in srgb, var(--calcite-color-border-1) 60%, var(--calcite-color-text-1));
-  --app-series-1: #970d63;
-  --app-series-2: #317b33;
-  --app-series-3: #565fb2;
-  --app-series-4: #7a6813;
-  --app-series-5: #311852;
-  --app-series-6: #a34d16;
-  --app-series-7: #067396;
-  --app-series-8: #65000d;
 }
 :root[data-design] .calcite-mode-dark {
-  --calcite-color-background: #10161c;
-  --calcite-color-foreground-1: #182027;
-  --calcite-color-foreground-2: #232c34;
-  --calcite-color-text-1: #e5eaef;
-  --calcite-color-text-2: #a1a9af;
-  --calcite-color-border-1: #49525a;
-  --calcite-color-brand: #ee7fc0;
-  --calcite-color-brand-hover: #f08ec8;
-  --calcite-color-brand-press: #f29ecf;
-  --calcite-color-text-inverse: #22031a;
+  --calcite-color-background: #1a1a2e;
+  --calcite-color-foreground-1: #5d34d0;
+  --calcite-color-foreground-2: #6740d3;
+  --calcite-color-text-1: #ffffff;
+  --calcite-color-text-2: #cec2f1;
+  --calcite-color-border-1: #7a59d8;
+  --calcite-color-brand: #0080ff;
+  --calcite-color-brand-hover: #2693ff;
+  --calcite-color-brand-press: #4da6ff;
   --calcite-color-foreground-3: color-mix(in srgb, var(--calcite-color-foreground-2) 95%, var(--calcite-color-text-1));
   --calcite-color-text-3: color-mix(in srgb, var(--calcite-color-text-2) 85%, var(--calcite-color-foreground-1));
   --calcite-color-border-2: color-mix(in srgb, var(--calcite-color-border-1) 75%, var(--calcite-color-foreground-1));
   --calcite-color-border-3: color-mix(in srgb, var(--calcite-color-border-1) 50%, var(--calcite-color-foreground-1));
   --calcite-color-border-input: color-mix(in srgb, var(--calcite-color-border-1) 60%, var(--calcite-color-text-1));
-  --app-series-1: #ee7fc0;
-  --app-series-2: #63c98e;
-  --app-series-3: #7d72c9;
-  --app-series-4: #b9b74b;
-  --app-series-5: #59bbfb;
-  --app-series-6: #ed9c55;
-  --app-series-7: #29d5e4;
-  --app-series-8: #f97772;
 }
 :root[data-design] {
-  --app-font: Cambria, Georgia, "Times New Roman", "Microsoft YaHei", "PingFang SC", serif;
-  --app-heading-size: 15px;
+  --app-font: monospace;
+  --app-heading-size: 18px;
   --app-gap: 16px;
   --app-pad: 16px;
-  --app-radius: 0px;
-  --app-overlay-opacity: 0.95;
-  --app-overlay-blur: 6px;
-  --app-control-radius: 0px;
+  --app-radius: 8px;
+  --app-control-radius: 5px;
   --app-block-pad: 16px;
-  --app-type-scale: 1.0769;
+  --app-type-scale: 1.2308;
 }
 :root[data-design] .app-block {
-  --calcite-font-line-height-relative-snug: 1.5;
+  --calcite-font-line-height-relative-snug: 1.38;
 }
 :root[data-design] body {
-  --calcite-font-family: Cambria, Georgia, "Times New Roman", "Microsoft YaHei", "PingFang SC", serif;
-  font-size: 14px;
-  line-height: 1.5;
+  --calcite-font-family: monospace;
+  font-size: 16px;
+  line-height: 1.38;
 }
 :root[data-design] #app-title {
-  font-size: min(30px, 8vw);
-  font-weight: 600;
-  letter-spacing: -0.02em;
-}
-:root[data-design] .app-region-title,
-:root[data-design] .app-block-title {
-  font-size: 15px;
-}
-:root[data-design] body {
-  --app-figure-color: var(--app-accent);
-}
-:root[data-design] #app-title,
-:root[data-design] .app-page-section-title {
-  font-family: "Segoe UI", "Helvetica Neue", Arial, "Microsoft YaHei", "PingFang SC", sans-serif;
-}
-:root[data-design] .app-region-title,
-:root[data-design] .app-block-title {
-  text-transform: uppercase;
-  letter-spacing: 0.07em;
+  font-size: min(36px, 8vw);
   font-weight: 700;
 }
+:root[data-design] .app-region-title,
 :root[data-design] .app-block-title {
-  font-size: calc(0.75rem * var(--app-type-scale, 1));
+  font-size: 18px;
 }
-:root[data-design] .app-region-title {
-  font-size: calc(0.8125rem * var(--app-type-scale, 1));
-}
-:root[data-design] .app-block-value,
-:root[data-design] .app-block-chart-value,
-:root[data-design] .app-gauge-percent {
-  font-family: "Cascadia Mono", Consolas, "SF Mono", Menlo, "DejaVu Sans Mono", monospace;
-  letter-spacing: -0.02em;
+:root[data-design] #app-title,
+:root[data-design] .app-page-section-title,
+:root[data-design] .app-region-title,
+:root[data-design] .app-block-title {
+  font-family: monospace;
 }
     </style>
   </head>
-  <body class="calcite-mode-light">
+  <body class="calcite-mode-dark">
     <header class="app-header" id="app-header" hidden>
       <div class="app-identity">
         <h1 id="app-title"></h1>

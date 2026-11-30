@@ -15,89 +15,239 @@
     "preset": "analysis",
     "showHeader": true,
     "theme": {
-      "mode": "light",
+      "mode": "dark",
       "accent": "default",
       "design": {
         "schemaVersion": 1,
-        "id": "almanac",
-        "name": "Almanac",
+        "id": "retro-futurism",
+        "name": "Retro-Futurism",
         "source": {
-          "kind": "built-in"
+          "kind": "library",
+          "scope": "project",
+          "id": "retro-futurism"
         },
-        "sourceSha256": "886823dd634fcb9f7c3a5ee314305b7fe259a8dc111b049bde4f4d32a177cd8a",
-        "guidance": "# Almanac\n\n## Overview\n\nFor apps that read like a reference book: census and demographics, statistics, indicators, rankings and yearly comparisons. The reader compares numbers across places and wants every one of them defined. A printed yearbook: a slate cover, a pale sheet, figures set like a table.\n\n## Colors\n\nThe page is a cool slate, a mid tone rather than white, and panels are a pale printed sheet on it; that slate is what sets the design apart. One magenta marks the accent and every measured number. Dark mode is blue-black with a lighter magenta. A `chart` of categories uses the design's series colors; a ranked `chart` of one measure stays in magenta.\n\n## Typography\n\nProse in a serif, titles in a sans, figures in a monospace so columns align. Panel and block titles are small capitals, like a table's head. Define every measure where it appears: \"Median age, 2020 census\". Content a behavior draws inherits the page's font and size.\n\n## Layout\n\nFavor a wide comparison panel beside the map, with a ranked chart or table that reads like a yearbook.\n\n## Elevation & Depth\n\nFlat. Square sheets with a firm one-pixel rule on the slate page; no shadow.\n\n## Shapes\n\nSquare corners throughout; chips stay fully round.\n\n## Components\n\n- **KPI:** the headline indicators with their year and unit, each in the monospace figure face.\n- **List:** prefer a `table` when the reader compares more than one measure across places.\n- **Selector:** chips for a category or a level; `steps` for an ordered sequence such as dates or phases.\n- **Chart:** sorted bars to rank, a donut only for parts of one whole.\n- **Buttons:** one primary action in a panel, labeled with a short verb.\n\n## Map\n\nA light gray basemap under a choropleth; the classes and their breaks are stated in a `legend`. Use a normalized measure for areas of different size.\n\n## Do's and Don'ts\n\n- Do state the year, the unit and the source of each figure.\n- Do sort a ranked chart.\n- Don't color a single-measure chart with many hues.\n- Don't leave a rate without what it is a rate of.",
+        "sourceSha256": "97a315894718805189ab30f60570eb487f16d0ec4740e8b689e2e3cc0bd5a048",
+        "guidance": "## Overview\n\nRetro-futuristic (cyberpunk/vaporwave) interface with neon colors (blue, pink, cyan), deep black background, 80s aesthetic, CRT scanlines, glitch effects, neon glow text/borders, monospace fonts, geometric patterns. Ideal for landing pages, saas. AI-ready template. Retro-futurism didn't start as a design trend. It started as a feeling — that electric hum of Vangelis synths over rain-soaked Los Angeles in Blade Runner, the light-cycle grids of Tron. These films didn't just imagine the future; they built an aesthetic language that refused to die. For decades it lived in the margins, in VHS cover art and forgotten arcade cabinets.\n\nThen synthwave happened. Musicians like Kavinsky and Perturbator weren't just making music — they were art-directing an entire visual movement. Album covers became mood boards. The neon grids, the chrome type, the sunset gradients — suddenly designers had a shared vocabulary that felt both familiar and impossibly cool.\n\nStranger Things blew the door wide open in 2016. What had been a niche nostalgia play became mainstream visual language overnight. But here's what matters: it stuck. Unlike most nostalgia cycles that burn hot and vanish, retro-futurism evolved into a legitimate design system. Designers learned to extract the principles — the contrast, the glow, the geometry — without requiring a DeLorean in every hero image.\n\n- Density: 5/10 — Balanced\n- Variance: 8/10 — Expressive\n- Motion: 4/10 — Subtle\n\n- **Style:** Nostalgic, Neon, Futuristic, Retro\n- **Keywords:** Vintage sci-fi, 80s aesthetic, neon glow, geometric patterns, CRT scanlines, pixel art, cyberpunk, synthwave\n- **Era:** 1980s Retro\n- **Light/Dark:** ✓ Full / ✓ Dark focused\n\n## Colors\n\n- **Neon Blue** (#0080FF) — Accent highlight, links and focus states\n- **Hot Pink** (#FF006E) — Primary text color\n- **Cyan** (#00FFFF) — Accent highlight, links and focus states\n- **Deep Black** (#1A1A2E) — Dark surface, primary background\n- **Purple** (#5D34D0) — Accent color, emphasis elements\n- **Metallic Silver** (#C0C0C0) — Extended palette, decorative use\n- **Gold** (#FFD700) — Premium accent, decorative highlights\n- **80s Pink** (#FF10F0) — Primary text color\n\n## Typography\n\n- **Display / Hero:** monospace — Weight 700, tight tracking, used for headline impact\n- **Body:** monospace — Weight 400, 16px/1.6 line-height, max 72ch per line\n- **UI Labels / Captions:** monospace — 0.875rem, weight 500, slight letter-spacing\n- **Monospace:** monospace — Used for code, metadata, and technical values\n\nScale:\n- Hero: clamp(2.5rem, 5vw, 4rem)\n- H1: 2.25rem\n- H2: 1.5rem\n- Body: 1rem / 1.6\n- Small: 0.875rem\n\n## Layout\n\n- **Grid:** CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.\n- **Spacing rhythm:** Balanced. Base unit: 0.5rem (8px).\n- **Section vertical gaps:** clamp(4rem, 8vw, 8rem).\n- **Hero layout:** Asymmetric composition.\n- **Feature sections:** Asymmetric grid with varied card sizes. No 3-equal-columns.\n- **Mobile collapse:** All multi-column layouts collapse below 768px. No horizontal overflow.\n- **z-index contract:** base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).\n\n## Elevation & Depth\n\nCRT scanlines (::before overlay), neon glow (text-shadow+box-shadow), glitch effects (skew/offset keyframes)\n\n- **Physics:** Ease-out curves, 200-300ms duration. Smooth and predictable.\n- **Entry animations:** Fade + translate-Y (16px → 0) over 420ms ease-out. Staggered cascades for lists: 80ms between items.\n- **Hover states:** Subtle color shift + shadow adjustment over 200ms.\n- **Page transitions:** Fade only (200ms).\n- **Performance:** Only transform and opacity animated. No layout-triggering properties.\n\n## Shapes\n\nBase corner radius: 8px. See rounded tokens in front matter for the full scale.\n\n## Components\n\n- **Primary Button:** Subtly rounded (0.5rem) shape. Accent color fill. Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press. Font weight 600. No outer glows.\n- **Secondary / Ghost Button:** Outline variant. 1.5px border in muted color. Text in primary color. Hover: subtle background fill.\n- **Cards:** Subtly rounded (0.5rem) corners. Surface background. Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.\n- **Inputs:** Label above input. 1px border stroke. Focus ring: 2px accent color offset 2px. Error text below in semantic red. No floating labels.\n- **Navigation:** Primary surface background. Active item: accent color indicator. Font weight 500 when active.\n- **Skeletons:** Shimmer animation matching component dimensions. No circular spinners.\n- **Empty States:** Icon-based composition with descriptive text and action button.\n\n## Do's and Don'ts\n\n- No emojis in UI — use icon system only (Lucide, Heroicons)\n- No pure white (#FFFFFF) backgrounds — use off-white or dark surfaces\n- No oversaturated accent colors (saturation cap: 80%)\n- No 3-column equal-width feature layouts — use zig-zag or asymmetric grid\n- No `h-screen` — use `min-h-[100dvh]`\n- No AI copywriting clichés: \"Elevate\", \"Seamless\", \"Unleash\", \"Next-Gen\"\n- No broken external image links — use picsum.photos or inline SVG\n- No generic lorem ipsum in demos\n\n- Do Neon colors used\n- Do CRT scanlines effect\n- Do Glitch animations active\n- Do Monospace font\n- Do Deep black background\n- Do Glow effects applied\n- Do 80s patterns present\n\n## Use Case\n\nLanding pages, SaaS\n\n<!-- Source: https://designmd.app/library/retro-futurism · designmd.app -->",
         "tokens": {
           "light": {
-            "background": "#c4cbd2",
-            "surface": "#e5eaef",
-            "surfaceRaised": "#d3d9df",
-            "foreground": "#060e15",
-            "foregroundMuted": "#3b434b",
-            "border": "#7f8890",
-            "accent": "#970d63",
-            "accentHover": "#850b57",
-            "accentActive": "#730a4b",
-            "accentLabel": "#f2f6f9"
+            "background": "#f7f7f7",
+            "surface": "#ffffff",
+            "surfaceRaised": "#f2f2f2",
+            "foreground": "#141414",
+            "foregroundMuted": "#4a4a4a",
+            "border": "#d4d4d4",
+            "accent": "#0073e6",
+            "accentHover": "#0062c4",
+            "accentActive": "#0051a1"
           },
           "dark": {
-            "background": "#10161c",
-            "surface": "#182027",
-            "surfaceRaised": "#232c34",
-            "foreground": "#e5eaef",
-            "foregroundMuted": "#a1a9af",
-            "border": "#49525a",
-            "accent": "#ee7fc0",
-            "accentHover": "#f08ec8",
-            "accentActive": "#f29ecf",
-            "accentLabel": "#22031a"
+            "background": "#46279c",
+            "surface": "#5d34d0",
+            "surfaceRaised": "#6740d3",
+            "foreground": "#ffffff",
+            "foregroundMuted": "#cec2f1",
+            "border": "#7a59d8",
+            "accent": "#0080ff",
+            "accentHover": "#2693ff",
+            "accentActive": "#4da6ff"
           },
           "typography": {
-            "fontFamily": "Cambria, Georgia, \"Times New Roman\", \"Microsoft YaHei\", \"PingFang SC\", serif",
-            "displayFamily": "\"Segoe UI\", \"Helvetica Neue\", Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
-            "bodySize": 14,
-            "headingSize": 15,
-            "titleSize": 30,
-            "lineHeight": 1.5,
-            "titleWeight": 600,
-            "titleLetterSpacing": -0.02
+            "fontFamily": "monospace",
+            "bodySize": 16,
+            "headingSize": 18,
+            "titleSize": 36,
+            "lineHeight": 1.38,
+            "titleWeight": 700
           },
           "spacing": {
             "gap": 16,
             "padding": 16
           },
-          "radius": 0,
-          "overlay": {
-            "opacity": 0.95,
-            "blur": 6
-          },
-          "chart": {
-            "light": [
-              "#970d63",
-              "#317b33",
-              "#565fb2",
-              "#7a6813",
-              "#311852",
-              "#a34d16",
-              "#067396",
-              "#65000d"
-            ],
-            "dark": [
-              "#ee7fc0",
-              "#63c98e",
-              "#7d72c9",
-              "#b9b74b",
-              "#59bbfb",
-              "#ed9c55",
-              "#29d5e4",
-              "#f97772"
-            ]
-          },
-          "style": {
-            "titles": "caps",
-            "figures": "mono",
-            "figureTone": "accent"
-          }
+          "radius": 6
+        },
+        "importReport": {
+          "format": "design-md",
+          "mappings": [
+            {
+              "role": "light.surface",
+              "source": "Calcite",
+              "value": "#ffffff",
+              "kind": "derived"
+            },
+            {
+              "role": "light.foreground",
+              "source": "Calcite",
+              "value": "#141414",
+              "kind": "derived"
+            },
+            {
+              "role": "light.accent",
+              "source": "colors.primary, adjusted so a button label reads on it",
+              "value": "#0073e6",
+              "original": "#0080ff",
+              "kind": "derived"
+            },
+            {
+              "role": "light.background",
+              "source": "Calcite",
+              "value": "#f7f7f7",
+              "kind": "derived"
+            },
+            {
+              "role": "light.surfaceRaised",
+              "source": "Calcite",
+              "value": "#f2f2f2",
+              "kind": "derived"
+            },
+            {
+              "role": "light.foregroundMuted",
+              "source": "Calcite",
+              "value": "#4a4a4a",
+              "kind": "derived"
+            },
+            {
+              "role": "light.border",
+              "source": "Calcite",
+              "value": "#d4d4d4",
+              "kind": "derived"
+            },
+            {
+              "role": "light.accentHover",
+              "source": "accent",
+              "value": "#0062c4",
+              "kind": "derived"
+            },
+            {
+              "role": "light.accentActive",
+              "source": "accent",
+              "value": "#0051a1",
+              "kind": "derived"
+            },
+            {
+              "role": "dark.surface",
+              "source": "colors.surface-dark",
+              "value": "#5d34d0",
+              "kind": "exact"
+            },
+            {
+              "role": "dark.foreground",
+              "source": "Calcite",
+              "value": "#ffffff",
+              "kind": "derived"
+            },
+            {
+              "role": "dark.accent",
+              "source": "colors.primary, adjusted so a button label reads on it",
+              "value": "#0080ff",
+              "kind": "derived"
+            },
+            {
+              "role": "dark.background",
+              "source": "surface",
+              "value": "#46279c",
+              "kind": "derived"
+            },
+            {
+              "role": "dark.surfaceRaised",
+              "source": "surface",
+              "value": "#6740d3",
+              "kind": "derived"
+            },
+            {
+              "role": "dark.foregroundMuted",
+              "source": "surface",
+              "value": "#cec2f1",
+              "kind": "derived"
+            },
+            {
+              "role": "dark.border",
+              "source": "surface",
+              "value": "#7a59d8",
+              "kind": "derived"
+            },
+            {
+              "role": "dark.accentHover",
+              "source": "accent",
+              "value": "#2693ff",
+              "kind": "derived"
+            },
+            {
+              "role": "dark.accentActive",
+              "source": "accent",
+              "value": "#4da6ff",
+              "kind": "derived"
+            },
+            {
+              "role": "typography.fontFamily",
+              "source": "typography.fontFamily",
+              "value": "monospace",
+              "kind": "exact"
+            },
+            {
+              "role": "typography.titleSize",
+              "source": "typography.h1.fontSize",
+              "value": "36",
+              "kind": "exact"
+            },
+            {
+              "role": "typography.bodySize",
+              "source": "typography.body-md.fontSize",
+              "value": "16",
+              "kind": "exact"
+            },
+            {
+              "role": "typography.headingSize",
+              "source": "Calcite",
+              "value": "18",
+              "kind": "derived"
+            },
+            {
+              "role": "typography.titleWeight",
+              "source": "typography.h1.fontWeight",
+              "value": "700",
+              "kind": "exact"
+            },
+            {
+              "role": "spacing.gap",
+              "source": "Calcite",
+              "value": "16",
+              "kind": "derived"
+            },
+            {
+              "role": "spacing.padding",
+              "source": "Calcite",
+              "value": "16",
+              "kind": "derived"
+            },
+            {
+              "role": "radius",
+              "source": "Calcite",
+              "value": "6",
+              "kind": "derived"
+            }
+          ],
+          "unsupported": [
+            "The file's surface is dark, so its colors are the dark palette and the light palette takes Calcite's neutrals. Use dark mode to see them.",
+            "components.button-primary.textColor #1a1a2e does not read on the light accent #0080ff, so light mode keeps Calcite's label.",
+            "components.button-primary.textColor #1a1a2e does not read on the dark accent #0080ff, so dark mode keeps Calcite's label.",
+            "Type styles with no Nova role, not used: label-caps",
+            "Colors with no Nova role, not used: secondary #ff006e, tertiary #00ffff, accent #c0c0c0",
+            "Component values with no Nova role, not used: button-primary.padding 12px"
+          ],
+          "guidanceExcerpt": false
+        },
+        "sourceMaterialSha256": {
+          "design": "55aa221bc105409110e4cf6e0935ac9e09ffc0afc3fec19bff5c527b98255bba"
         }
+      },
+      "overrides": {
+        "dark": {
+          "background": "#1a1a2e"
+        },
+        "typography": {
+          "displayFamily": "monospace"
+        },
+        "radius": 8
       }
     },
     "layout": {
