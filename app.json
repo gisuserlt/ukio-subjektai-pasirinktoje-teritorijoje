@@ -1,0 +1,207 @@
+{
+  "version": "0.3",
+  "kind": "app",
+  "generatedAt": "2026-11-30T09:55:35.328Z",
+  "item": {
+    "title": "Ūkio subjektai pasirinktoje teritorijoje",
+    "subtitle": "2026 m. veikiantys ūkio subjektai · EVRK poklasiai"
+  },
+  "map": {
+    "type": "webmap",
+    "path": "./map.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "analysis",
+    "showHeader": true,
+    "theme": {
+      "mode": "light",
+      "accent": "default",
+      "design": {
+        "schemaVersion": 1,
+        "id": "almanac",
+        "name": "Almanac",
+        "source": {
+          "kind": "built-in"
+        },
+        "sourceSha256": "886823dd634fcb9f7c3a5ee314305b7fe259a8dc111b049bde4f4d32a177cd8a",
+        "guidance": "# Almanac\n\n## Overview\n\nFor apps that read like a reference book: census and demographics, statistics, indicators, rankings and yearly comparisons. The reader compares numbers across places and wants every one of them defined. A printed yearbook: a slate cover, a pale sheet, figures set like a table.\n\n## Colors\n\nThe page is a cool slate, a mid tone rather than white, and panels are a pale printed sheet on it; that slate is what sets the design apart. One magenta marks the accent and every measured number. Dark mode is blue-black with a lighter magenta. A `chart` of categories uses the design's series colors; a ranked `chart` of one measure stays in magenta.\n\n## Typography\n\nProse in a serif, titles in a sans, figures in a monospace so columns align. Panel and block titles are small capitals, like a table's head. Define every measure where it appears: \"Median age, 2020 census\". Content a behavior draws inherits the page's font and size.\n\n## Layout\n\nFavor a wide comparison panel beside the map, with a ranked chart or table that reads like a yearbook.\n\n## Elevation & Depth\n\nFlat. Square sheets with a firm one-pixel rule on the slate page; no shadow.\n\n## Shapes\n\nSquare corners throughout; chips stay fully round.\n\n## Components\n\n- **KPI:** the headline indicators with their year and unit, each in the monospace figure face.\n- **List:** prefer a `table` when the reader compares more than one measure across places.\n- **Selector:** chips for a category or a level; `steps` for an ordered sequence such as dates or phases.\n- **Chart:** sorted bars to rank, a donut only for parts of one whole.\n- **Buttons:** one primary action in a panel, labeled with a short verb.\n\n## Map\n\nA light gray basemap under a choropleth; the classes and their breaks are stated in a `legend`. Use a normalized measure for areas of different size.\n\n## Do's and Don'ts\n\n- Do state the year, the unit and the source of each figure.\n- Do sort a ranked chart.\n- Don't color a single-measure chart with many hues.\n- Don't leave a rate without what it is a rate of.",
+        "tokens": {
+          "light": {
+            "background": "#c4cbd2",
+            "surface": "#e5eaef",
+            "surfaceRaised": "#d3d9df",
+            "foreground": "#060e15",
+            "foregroundMuted": "#3b434b",
+            "border": "#7f8890",
+            "accent": "#970d63",
+            "accentHover": "#850b57",
+            "accentActive": "#730a4b",
+            "accentLabel": "#f2f6f9"
+          },
+          "dark": {
+            "background": "#10161c",
+            "surface": "#182027",
+            "surfaceRaised": "#232c34",
+            "foreground": "#e5eaef",
+            "foregroundMuted": "#a1a9af",
+            "border": "#49525a",
+            "accent": "#ee7fc0",
+            "accentHover": "#f08ec8",
+            "accentActive": "#f29ecf",
+            "accentLabel": "#22031a"
+          },
+          "typography": {
+            "fontFamily": "Cambria, Georgia, \"Times New Roman\", \"Microsoft YaHei\", \"PingFang SC\", serif",
+            "displayFamily": "\"Segoe UI\", \"Helvetica Neue\", Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+            "bodySize": 14,
+            "headingSize": 15,
+            "titleSize": 30,
+            "lineHeight": 1.5,
+            "titleWeight": 600,
+            "titleLetterSpacing": -0.02
+          },
+          "spacing": {
+            "gap": 16,
+            "padding": 16
+          },
+          "radius": 0,
+          "overlay": {
+            "opacity": 0.95,
+            "blur": 6
+          },
+          "chart": {
+            "light": [
+              "#970d63",
+              "#317b33",
+              "#565fb2",
+              "#7a6813",
+              "#311852",
+              "#a34d16",
+              "#067396",
+              "#65000d"
+            ],
+            "dark": [
+              "#ee7fc0",
+              "#63c98e",
+              "#7d72c9",
+              "#b9b74b",
+              "#59bbfb",
+              "#ed9c55",
+              "#29d5e4",
+              "#f97772"
+            ]
+          },
+          "style": {
+            "titles": "caps",
+            "figures": "mono",
+            "figureTone": "accent"
+          }
+        }
+      }
+    },
+    "layout": {
+      "left": {
+        "hidden": false,
+        "width": "400px",
+        "title": "Teritorijos analizė",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "polygon-controls"
+          },
+          {
+            "type": "customMount",
+            "id": "polygon-results"
+          }
+        ]
+      }
+    },
+    "layoutMode": "docked",
+    "widgets": [
+      {
+        "id": "default-home",
+        "type": "home",
+        "slot": "top-left",
+        "config": {}
+      },
+      {
+        "id": "default-scale-bar",
+        "type": "scaleBar",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-legend",
+        "type": "legend",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-layer-list",
+        "type": "layerList",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "default-basemap-gallery",
+        "type": "basemapGallery",
+        "slot": "top-right",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "behaviors": [
+      {
+        "id": "polygon-business-analysis",
+        "label": "Ūkio subjektų analizė pagal nubraižytą poligoną",
+        "bundlePath": "./runtime/behaviors/polygon-business-analysis-d089a11e4fc4010d.js",
+        "sourceSha256": "d089a11e4fc4010dd2360a5359614482763d1dabcde699b76feffe68ffd58d91",
+        "modulePaths": [
+          "esri/Graphic",
+          "esri/geometry/Polygon",
+          "esri/geometry/operators/geodeticAreaOperator",
+          "esri/layers/GraphicsLayer",
+          "esri/widgets/Sketch/SketchViewModel"
+        ],
+        "config": {
+          "layerId": "1a22c13449f-layer-26",
+          "codeField": "evrk_subclass_code",
+          "titleField": "evrk_subclass_title"
+        },
+        "mounts": [
+          "polygon-controls",
+          "polygon-results"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-11-30T10:59:06.686Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "dc22da64-a841-43ba-960e-047659a3b5bd",
+    "presentationMode": "app",
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://hb.maps.arcgis.com",
+      "mapId": "output-d357d1bb-aac4-4c18-bcf9-c93e34c786d1",
+      "mapName": "New Conversation",
+      "viewMode": "2d",
+      "capturedAt": "2026-11-30T10:52:14.827Z",
+      "sourceItem": {
+        "itemId": "7a957a7b96b74a65898c76dc4f9a4651",
+        "portalUrl": "https://hb.maps.arcgis.com"
+      }
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": [],
+    "notes": [
+      "Opened from portal item 7a957a7b96b74a65898c76dc4f9a4651 at https://hb.maps.arcgis.com/sharing/rest."
+    ]
+  }
+}

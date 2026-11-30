@@ -1,0 +1,438 @@
+{
+  "operationalLayers": [
+    {
+      "id": "1a22c13449f-layer-26",
+      "title": "2026 m. veikiantys ūkio subjektai",
+      "url": "https://services-eu1.arcgis.com/rHAjZpbf6qHK8UCL/arcgis/rest/services/vus2026/FeatureServer/0",
+      "itemId": "873ce8253df9417286bb04f7d12c0053",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "minScale": 0,
+        "definitionExpression": "adresas LIKE '%Alyt%'",
+        "fieldConfigurations": [
+          {
+            "name": "pajamos",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 6,
+              "minimumFractionDigits": 6,
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "darbuotoju_sk",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "metai",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "SAV_ID",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          }
+        ]
+      },
+      "featureEffect": null,
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "description": "",
+            "fieldInfos": [
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 0,
+                  "useGrouping": "never"
+                },
+                "fieldName": "OBJECTID",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 0
+                },
+                "isEditable": false,
+                "label": "object_id",
+                "visible": true
+              },
+              {
+                "fieldName": "ja_kodas",
+                "isEditable": true,
+                "label": "ja_kodas",
+                "visible": true
+              },
+              {
+                "fieldName": "pavadinimas",
+                "isEditable": true,
+                "label": "pavadinimas",
+                "visible": true
+              },
+              {
+                "fieldName": "adresas",
+                "isEditable": true,
+                "label": "adresas",
+                "visible": true
+              },
+              {
+                "fieldName": "nuosavybes_forma",
+                "isEditable": true,
+                "label": "nuosavybes_forma",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "maximumFractionDigits": 6,
+                  "minimumFractionDigits": 6,
+                  "useGrouping": "never"
+                },
+                "fieldName": "pajamos",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 6
+                },
+                "isEditable": true,
+                "label": "pajamos",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "never"
+                },
+                "fieldName": "darbuotoju_sk",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "darbuotoju_sk",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "never"
+                },
+                "fieldName": "metai",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "metai",
+                "visible": true
+              },
+              {
+                "fieldName": "SAV_KODAS",
+                "isEditable": true,
+                "label": "sav_kodas",
+                "visible": true
+              },
+              {
+                "fieldFormat": {
+                  "type": "number",
+                  "useGrouping": "never"
+                },
+                "fieldName": "SAV_ID",
+                "format": {
+                  "digitSeparator": false,
+                  "places": 2
+                },
+                "isEditable": true,
+                "label": "sav_id",
+                "visible": true
+              },
+              {
+                "fieldName": "SAV_PAV",
+                "isEditable": true,
+                "label": "sav_pav",
+                "visible": true
+              },
+              {
+                "fieldName": "teisine_forma",
+                "isEditable": true,
+                "label": "teisine_forma",
+                "visible": true
+              },
+              {
+                "fieldName": "teisine_forma_pavadinimas",
+                "isEditable": true,
+                "label": "teisine_forma_pavadinimas",
+                "visible": true
+              },
+              {
+                "fieldName": "evrk_section_code",
+                "isEditable": true,
+                "label": "evrk_section_code",
+                "visible": true
+              },
+              {
+                "fieldName": "evrk_section_title",
+                "isEditable": true,
+                "label": "evrk_section_title",
+                "visible": true
+              },
+              {
+                "fieldName": "evrk_chapter_code",
+                "isEditable": true,
+                "label": "evrk_chapter_code",
+                "visible": true
+              },
+              {
+                "fieldName": "evrk_chapter_title",
+                "isEditable": true,
+                "label": "evrk_chapter_title",
+                "visible": true
+              },
+              {
+                "fieldName": "evrk_group_code",
+                "isEditable": true,
+                "label": "evrk_group_code",
+                "visible": true
+              },
+              {
+                "fieldName": "evrk_group_title",
+                "isEditable": true,
+                "label": "evrk_group_title",
+                "visible": true
+              },
+              {
+                "fieldName": "evrk_class_code",
+                "isEditable": true,
+                "label": "evrk_class_code",
+                "visible": true
+              },
+              {
+                "fieldName": "evrk_class_title",
+                "isEditable": true,
+                "label": "evrk_class_title",
+                "visible": true
+              },
+              {
+                "fieldName": "evrk_subclass_code",
+                "isEditable": true,
+                "label": "evrk_subclass_code",
+                "visible": true
+              },
+              {
+                "fieldName": "evrk_subclass_title",
+                "isEditable": true,
+                "label": "evrk_subclass_title",
+                "visible": true
+              }
+            ],
+            "title": ""
+          }
+        ],
+        "expressionInfos": [],
+        "fieldInfos": [
+          {
+            "fieldName": "OBJECTID",
+            "format": {
+              "digitSeparator": false,
+              "places": 0
+            },
+            "isEditable": false,
+            "label": "object_id",
+            "visible": true
+          },
+          {
+            "fieldName": "ja_kodas",
+            "isEditable": true,
+            "label": "ja_kodas",
+            "visible": true
+          },
+          {
+            "fieldName": "pavadinimas",
+            "isEditable": true,
+            "label": "pavadinimas",
+            "visible": true
+          },
+          {
+            "fieldName": "adresas",
+            "isEditable": true,
+            "label": "adresas",
+            "visible": true
+          },
+          {
+            "fieldName": "nuosavybes_forma",
+            "isEditable": true,
+            "label": "nuosavybes_forma",
+            "visible": true
+          },
+          {
+            "fieldName": "pajamos",
+            "format": {
+              "digitSeparator": false,
+              "places": 6
+            },
+            "isEditable": true,
+            "label": "pajamos",
+            "visible": true
+          },
+          {
+            "fieldName": "darbuotoju_sk",
+            "format": {
+              "digitSeparator": false,
+              "places": 0
+            },
+            "isEditable": true,
+            "label": "darbuotoju_sk",
+            "visible": true
+          },
+          {
+            "fieldName": "metai",
+            "format": {
+              "digitSeparator": false,
+              "places": 0
+            },
+            "isEditable": true,
+            "label": "metai",
+            "visible": true
+          },
+          {
+            "fieldName": "SAV_KODAS",
+            "isEditable": true,
+            "label": "sav_kodas",
+            "visible": true
+          },
+          {
+            "fieldName": "SAV_ID",
+            "format": {
+              "digitSeparator": false,
+              "places": 0
+            },
+            "isEditable": true,
+            "label": "sav_id",
+            "visible": true
+          },
+          {
+            "fieldName": "SAV_PAV",
+            "isEditable": true,
+            "label": "sav_pav",
+            "visible": true
+          },
+          {
+            "fieldName": "teisine_forma",
+            "isEditable": true,
+            "label": "teisine_forma",
+            "visible": true
+          },
+          {
+            "fieldName": "teisine_forma_pavadinimas",
+            "isEditable": true,
+            "label": "teisine_forma_pavadinimas",
+            "visible": true
+          },
+          {
+            "fieldName": "evrk_section_code",
+            "isEditable": true,
+            "label": "evrk_section_code",
+            "visible": true
+          },
+          {
+            "fieldName": "evrk_section_title",
+            "isEditable": true,
+            "label": "evrk_section_title",
+            "visible": true
+          },
+          {
+            "fieldName": "evrk_chapter_code",
+            "isEditable": true,
+            "label": "evrk_chapter_code",
+            "visible": true
+          },
+          {
+            "fieldName": "evrk_chapter_title",
+            "isEditable": true,
+            "label": "evrk_chapter_title",
+            "visible": true
+          },
+          {
+            "fieldName": "evrk_group_code",
+            "isEditable": true,
+            "label": "evrk_group_code",
+            "visible": true
+          },
+          {
+            "fieldName": "evrk_group_title",
+            "isEditable": true,
+            "label": "evrk_group_title",
+            "visible": true
+          },
+          {
+            "fieldName": "evrk_class_code",
+            "isEditable": true,
+            "label": "evrk_class_code",
+            "visible": true
+          },
+          {
+            "fieldName": "evrk_class_title",
+            "isEditable": true,
+            "label": "evrk_class_title",
+            "visible": true
+          },
+          {
+            "fieldName": "evrk_subclass_code",
+            "isEditable": true,
+            "label": "evrk_subclass_code",
+            "visible": true
+          },
+          {
+            "fieldName": "evrk_subclass_title",
+            "isEditable": true,
+            "label": "evrk_subclass_title",
+            "visible": true
+          }
+        ],
+        "title": "{ja_kodas}"
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "mapslt_ortofoto_3018",
+        "opacity": 1,
+        "title": "Maps.lt ortofoto (LKS94)",
+        "url": "https://maps.lt/arcgis/rest/services/mapslt_ortofoto/MapServer",
+        "visibility": true,
+        "layerType": "ArcGISTiledMapServiceLayer"
+      }
+    ],
+    "title": "Maps.lt ortofoto (LKS94)"
+  },
+  "authoringApp": "ArcGIS API for JavaScript",
+  "authoringAppVersion": "5.1",
+  "spatialReference": {
+    "latestWkid": 3346,
+    "wkid": 2600
+  },
+  "timeZone": "system",
+  "version": "2.37",
+  "initialState": {
+    "viewpoint": {
+      "rotation": 0.9946329431777017,
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3346,
+          "wkid": 2600
+        },
+        "xmin": 304066.0243740912,
+        "ymin": 5937454.384908624,
+        "xmax": 679775.109125594,
+        "ymax": 6275592.561184976
+      }
+    }
+  }
+}

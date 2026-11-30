@@ -1,0 +1,18 @@
+{
+  "kind": "arcgis-nova-deployable-app",
+  "version": "0.1",
+  "generatedAt": "2026-11-30T10:52:14.827Z",
+  "title": "Ūkio subjektai pasirinktoje teritorijoje",
+  "authMode": "oauth",
+  "entry": "index.html",
+  "sourceAppPath": "outputs/apps/2026-11-30T09-55-35-dc22da64-a841-43ba-960e-047659a3b5bd/index.html",
+  "files": {
+    "app": "app.json",
+    "map": "map.json",
+    "runtime": "app.js",
+    "auth": "standalone-auth.js"
+  },
+  "portalUrl": "https://hb.maps.arcgis.com",
+  "appId": "aHHJFpe7K5o6m3Oa",
+  "deploymentUrl": "https://gisuserlt.github.io/ukio-subjektai-pasirinktoje-teritorijoje/"
+}
